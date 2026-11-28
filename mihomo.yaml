@@ -35,22 +35,22 @@ proxies:
   - {name: "📢 https://t.me/irnova", server: 192.0.2.1, port: 443, type: vmess, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, alterId: 0, cipher: auto, tls: true, servername: "lunar-finch-f1d7-70f08909.pages.dev", network: ws, ws-opts: {path: "/?fake=1", headers: {Host: "lunar-finch-f1d7-70f08909.pages.dev"}}, udp: false}
   - {name: "📊 0.00GB / 9999GB (0%)  |  📅 2099-01-01", server: 192.0.2.1, port: 443, type: vmess, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, alterId: 0, cipher: auto, tls: true, servername: "lunar-finch-f1d7-70f08909.pages.dev", network: ws, ws-opts: {path: "/?fake=1", headers: {Host: "lunar-finch-f1d7-70f08909.pages.dev"}}, udp: false}
   - {name: "سرویس رایگان نوا @irnova lunar-finch-f1d7-70f08909.pages.dev:443 [VLESS]", server: lunar-finch-f1d7-70f08909.pages.dev, port: 443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 172.67.154.117:2083 [VLESS]", server: 172.67.154.117, port: 2083, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 104.17.132.67:2083 [VLESS]", server: 104.17.132.67, port: 2083, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 104.19.168.208:2053 [VLESS]", server: 104.19.168.208, port: 2053, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 141.101.113.161:443 [VLESS]", server: 141.101.113.161, port: 443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 104.19.58.131:443 [VLESS]", server: 104.19.58.131, port: 443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 188.164.248.19:2096 [VLESS]", server: 188.164.248.19, port: 2096, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 104.17.151.30:2083 [VLESS]", server: 104.17.151.30, port: 2083, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 104.18.41.54:8443 [VLESS]", server: 104.18.41.54, port: 8443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 162.159.148.178:2083 [VLESS]", server: 162.159.148.178, port: 2083, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 172.66.214.159:2087 [VLESS]", server: 172.66.214.159, port: 2087, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 172.64.154.45:2096 [VLESS]", server: 172.64.154.45, port: 2096, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 104.19.46.217:2096 [VLESS]", server: 104.19.46.217, port: 2096, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 172.64.151.235:2053 [VLESS]", server: 172.64.151.235, port: 2053, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 172.66.214.202:8443 [VLESS]", server: 172.66.214.202, port: 8443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 104.17.127.110:2083 [VLESS]", server: 104.17.127.110, port: 2083, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 162.159.32.56:8443 [VLESS]", server: 162.159.32.56, port: 8443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 172.67.251.156:2053 [VLESS]", server: 172.67.251.156, port: 2053, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 172.64.67.159:2096 [VLESS]", server: 172.64.67.159, port: 2096, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 172.64.153.220:8443 [VLESS]", server: 172.64.153.220, port: 8443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 104.18.33.186:443 [VLESS]", server: 104.18.33.186, port: 443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 104.17.153.63:8443 [VLESS]", server: 104.17.153.63, port: 8443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 172.64.146.148:2096 [VLESS]", server: 172.64.146.148, port: 2096, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 162.159.138.173:2083 [VLESS]", server: 162.159.138.173, port: 2083, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 172.64.154.118:2087 [VLESS]", server: 172.64.154.118, port: 2087, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 104.17.171.94:8443 [VLESS]", server: 104.17.171.94, port: 8443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 172.64.151.61:2053 [VLESS]", server: 172.64.151.61, port: 2053, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 104.17.118.239:443 [VLESS]", server: 104.17.118.239, port: 443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 104.18.47.76:2096 [VLESS]", server: 104.18.47.76, port: 2096, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 104.17.140.193:8443 [VLESS]", server: 104.17.140.193, port: 8443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 104.17.187.142:2096 [VLESS]", server: 104.17.187.142, port: 2096, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 172.64.153.250:443 [VLESS]", server: 172.64.153.250, port: 443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 104.18.47.88:8443 [VLESS]", server: 104.18.47.88, port: 8443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
   - {name: "سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS]", server: 104.18.0.0, port: 443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
   - {name: "سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS]", server: 104.18.1.1, port: 2053, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
 proxy-groups:
@@ -64,22 +64,22 @@ proxy-groups:
       - 🔮 负载均衡
       - DIRECT
       - سرویس رایگان نوا @irnova lunar-finch-f1d7-70f08909.pages.dev:443 [VLESS]
-      - سرویس رایگان نوا @irnova 172.67.154.117:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.132.67:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 104.19.168.208:2053 [VLESS]
-      - سرویس رایگان نوا @irnova 141.101.113.161:443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.19.58.131:443 [VLESS]
-      - سرویس رایگان نوا @irnova 188.164.248.19:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.151.30:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 104.18.41.54:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 162.159.148.178:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 172.66.214.159:2087 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.154.45:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 104.19.46.217:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.151.235:2053 [VLESS]
-      - سرویس رایگان نوا @irnova 172.66.214.202:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.127.110:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 162.159.32.56:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.67.251.156:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.67.159:2096 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.153.220:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.18.33.186:443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.153.63:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.146.148:2096 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.138.173:2083 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.154.118:2087 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.171.94:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.151.61:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.118.239:443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.18.47.76:2096 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.140.193:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.187.142:2096 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.153.250:443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.18.47.88:8443 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS]
   - name: ♻️ 自动选择
@@ -89,22 +89,22 @@ proxy-groups:
     tolerance: 50
     proxies:
       - سرویس رایگان نوا @irnova lunar-finch-f1d7-70f08909.pages.dev:443 [VLESS]
-      - سرویس رایگان نوا @irnova 172.67.154.117:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.132.67:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 104.19.168.208:2053 [VLESS]
-      - سرویس رایگان نوا @irnova 141.101.113.161:443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.19.58.131:443 [VLESS]
-      - سرویس رایگان نوا @irnova 188.164.248.19:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.151.30:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 104.18.41.54:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 162.159.148.178:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 172.66.214.159:2087 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.154.45:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 104.19.46.217:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.151.235:2053 [VLESS]
-      - سرویس رایگان نوا @irnova 172.66.214.202:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.127.110:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 162.159.32.56:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.67.251.156:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.67.159:2096 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.153.220:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.18.33.186:443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.153.63:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.146.148:2096 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.138.173:2083 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.154.118:2087 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.171.94:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.151.61:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.118.239:443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.18.47.76:2096 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.140.193:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.187.142:2096 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.153.250:443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.18.47.88:8443 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS]
   - name: 🔯 故障转移
@@ -113,22 +113,22 @@ proxy-groups:
     interval: 180
     proxies:
       - سرویس رایگان نوا @irnova lunar-finch-f1d7-70f08909.pages.dev:443 [VLESS]
-      - سرویس رایگان نوا @irnova 172.67.154.117:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.132.67:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 104.19.168.208:2053 [VLESS]
-      - سرویس رایگان نوا @irnova 141.101.113.161:443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.19.58.131:443 [VLESS]
-      - سرویس رایگان نوا @irnova 188.164.248.19:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.151.30:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 104.18.41.54:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 162.159.148.178:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 172.66.214.159:2087 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.154.45:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 104.19.46.217:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.151.235:2053 [VLESS]
-      - سرویس رایگان نوا @irnova 172.66.214.202:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.127.110:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 162.159.32.56:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.67.251.156:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.67.159:2096 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.153.220:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.18.33.186:443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.153.63:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.146.148:2096 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.138.173:2083 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.154.118:2087 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.171.94:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.151.61:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.118.239:443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.18.47.76:2096 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.140.193:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.187.142:2096 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.153.250:443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.18.47.88:8443 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS]
   - name: 🔮 负载均衡
@@ -138,22 +138,22 @@ proxy-groups:
     interval: 180
     proxies:
       - سرویس رایگان نوا @irnova lunar-finch-f1d7-70f08909.pages.dev:443 [VLESS]
-      - سرویس رایگان نوا @irnova 172.67.154.117:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.132.67:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 104.19.168.208:2053 [VLESS]
-      - سرویس رایگان نوا @irnova 141.101.113.161:443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.19.58.131:443 [VLESS]
-      - سرویس رایگان نوا @irnova 188.164.248.19:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.151.30:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 104.18.41.54:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 162.159.148.178:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 172.66.214.159:2087 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.154.45:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 104.19.46.217:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.151.235:2053 [VLESS]
-      - سرویس رایگان نوا @irnova 172.66.214.202:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.127.110:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 162.159.32.56:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.67.251.156:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.67.159:2096 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.153.220:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.18.33.186:443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.153.63:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.146.148:2096 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.138.173:2083 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.154.118:2087 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.171.94:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.151.61:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.118.239:443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.18.47.76:2096 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.140.193:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.187.142:2096 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.153.250:443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.18.47.88:8443 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS]
   - name: 🎯 全球直连
@@ -182,22 +182,22 @@ proxy-groups:
       - 🔯 故障转移
       - 🔮 负载均衡
       - سرویس رایگان نوا @irnova lunar-finch-f1d7-70f08909.pages.dev:443 [VLESS]
-      - سرویس رایگان نوا @irnova 172.67.154.117:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.132.67:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 104.19.168.208:2053 [VLESS]
-      - سرویس رایگان نوا @irnova 141.101.113.161:443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.19.58.131:443 [VLESS]
-      - سرویس رایگان نوا @irnova 188.164.248.19:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.151.30:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 104.18.41.54:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 162.159.148.178:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 172.66.214.159:2087 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.154.45:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 104.19.46.217:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.151.235:2053 [VLESS]
-      - سرویس رایگان نوا @irnova 172.66.214.202:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.127.110:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 162.159.32.56:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.67.251.156:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.67.159:2096 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.153.220:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.18.33.186:443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.153.63:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.146.148:2096 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.138.173:2083 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.154.118:2087 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.171.94:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.151.61:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.118.239:443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.18.47.76:2096 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.140.193:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.187.142:2096 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.153.250:443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.18.47.88:8443 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS]
   - name: ☁️ CloudFlareCDN
@@ -212,22 +212,22 @@ proxy-groups:
       - 🔯 故障转移
       - 🔮 负载均衡
       - سرویس رایگان نوا @irnova lunar-finch-f1d7-70f08909.pages.dev:443 [VLESS]
-      - سرویس رایگان نوا @irnova 172.67.154.117:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.132.67:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 104.19.168.208:2053 [VLESS]
-      - سرویس رایگان نوا @irnova 141.101.113.161:443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.19.58.131:443 [VLESS]
-      - سرویس رایگان نوا @irnova 188.164.248.19:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.151.30:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 104.18.41.54:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 162.159.148.178:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 172.66.214.159:2087 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.154.45:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 104.19.46.217:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.151.235:2053 [VLESS]
-      - سرویس رایگان نوا @irnova 172.66.214.202:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.127.110:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 162.159.32.56:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.67.251.156:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.67.159:2096 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.153.220:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.18.33.186:443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.153.63:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.146.148:2096 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.138.173:2083 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.154.118:2087 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.171.94:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.151.61:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.118.239:443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.18.47.76:2096 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.140.193:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.187.142:2096 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.153.250:443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.18.47.88:8443 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS]
 rules:
@@ -325,7 +325,6 @@ rules:
   - DOMAIN-KEYWORD,guanggao,🛑 全球拦截
   - DOMAIN-KEYWORD,omgmta,🛑 全球拦截
   - DOMAIN-KEYWORD,omniture,🛑 全球拦截
-  - DOMAIN-KEYWORD,openx,🛑 全球拦截
   - DOMAIN-KEYWORD,partnerad,🛑 全球拦截
   - DOMAIN-KEYWORD,pingfore,🛑 全球拦截
   - DOMAIN-KEYWORD,socdm,🛑 全球拦截
@@ -637,7 +636,6 @@ rules:
   - DOMAIN-SUFFIX,switchadhub.com,🛑 全球拦截
   - DOMAIN-SUFFIX,sycbbs.com,🛑 全球拦截
   - DOMAIN-SUFFIX,synacast.com,🛑 全球拦截
-  - DOMAIN-SUFFIX,sysdig.com,🛑 全球拦截
   - DOMAIN-SUFFIX,talkingdata.com,🛑 全球拦截
   - DOMAIN-SUFFIX,talkingdata.net,🛑 全球拦截
   - DOMAIN-SUFFIX,tansuotv.com,🛑 全球拦截
@@ -834,6 +832,9 @@ rules:
   - DOMAIN-SUFFIX,nend.net,🛑 全球拦截
   - DOMAIN-SUFFIX,netshelter.net,🛑 全球拦截
   - DOMAIN-SUFFIX,nexage.com,🛑 全球拦截
+  - DOMAIN-SUFFIX,openx.net,🛑 全球拦截
+  - DOMAIN-SUFFIX,openxenterprise.com,🛑 全球拦截
+  - DOMAIN-SUFFIX,openxmarket.asia,🛑 全球拦截
   - DOMAIN-SUFFIX,owneriq.net,🛑 全球拦截
   - DOMAIN-SUFFIX,pixels.asia,🛑 全球拦截
   - DOMAIN-SUFFIX,plista.com,🛑 全球拦截
@@ -9521,6 +9522,9 @@ rules:
   - DOMAIN,v1alj9xr0qxh.u0op6.adobestats.io,🛑 全球拦截
   - DOMAIN,dm2rgokrftc.u0op6.adobestats.io,🛑 全球拦截
   - DOMAIN,8fxx4s39t0.4cbdo.adobestats.io,🛑 全球拦截
+  - DOMAIN,e3cd8djkclh.ay6tu.adobestats.io,🛑 全球拦截
+  - DOMAIN,i3bffsy8lz.u0op6.adobestats.io,🛑 全球拦截
+  - DOMAIN,rupmsjmytiwg.u0op6.adobestats.io,🛑 全球拦截
   - DOMAIN-SUFFIX,265.com,🚀 节点选择
   - DOMAIN-SUFFIX,2mdn.net,🚀 节点选择
   - DOMAIN-SUFFIX,alt1-mtalk.google.com,🚀 节点选择
@@ -9554,6 +9558,7 @@ rules:
   - DOMAIN,dl.steam.clngaa.com,🎯 全球直连
   - DOMAIN,dl.steam.ksyna.com,🎯 全球直连
   - DOMAIN,dota2.wmsj.cn,🎯 全球直连
+  - DOMAIN,gstore.val.manlaxy.com,🎯 全球直连
   - DOMAIN,st.dl.bscstorage.net,🎯 全球直连
   - DOMAIN,st.dl.eccdnx.com,🎯 全球直连
   - DOMAIN,st.dl.pinyuncloud.com,🎯 全球直连
@@ -9581,53 +9586,6 @@ rules:
   - IP-CIDR6,2001:b28:f23f::/48,🚀 节点选择,no-resolve
   - DOMAIN-SUFFIX,edgedatg.com,🚀 节点选择
   - DOMAIN-SUFFIX,go.com,🚀 节点选择
-  - DOMAIN-KEYWORD,anthropic,🚀 节点选择
-  - DOMAIN-KEYWORD,claude,🚀 节点选择
-  - DOMAIN-KEYWORD,openai,🚀 节点选择
-  - DOMAIN,ai.google.dev,🚀 节点选择
-  - DOMAIN,aistudio.google.com,🚀 节点选择
-  - DOMAIN,api.githubcopilot.com,🚀 节点选择
-  - DOMAIN,api.groq.com,🚀 节点选择
-  - DOMAIN,api.together.xyz,🚀 节点选择
-  - DOMAIN,bard.google.com,🚀 节点选择
-  - DOMAIN,console.groq.com,🚀 节点选择
-  - DOMAIN,copilot-proxy.githubusercontent.com,🚀 节点选择
-  - DOMAIN,gemini.google.com,🚀 节点选择
-  - DOMAIN,generativelanguage.googleapis.com,🚀 节点选择
-  - DOMAIN,notebooklm.google.com,🚀 节点选择
-  - DOMAIN,sydney.bing.com,🚀 节点选择
-  - DOMAIN-SUFFIX,ai.azure.com,🚀 节点选择
-  - DOMAIN-SUFFIX,anthropic.com,🚀 节点选择
-  - DOMAIN-SUFFIX,auth0.com,🚀 节点选择
-  - DOMAIN-SUFFIX,bard.google.com,🚀 节点选择
-  - DOMAIN-SUFFIX,chatgpt.com,🚀 节点选择
-  - DOMAIN-SUFFIX,claude.ai,🚀 节点选择
-  - DOMAIN-SUFFIX,claude.com,🚀 节点选择
-  - DOMAIN-SUFFIX,claudeusercontent.com,🚀 节点选择
-  - DOMAIN-SUFFIX,client-api.arkoselabs.com,🚀 节点选择
-  - DOMAIN-SUFFIX,copilot.cloud.microsoft,🚀 节点选择
-  - DOMAIN-SUFFIX,copilot.microsoft.com,🚀 节点选择
-  - DOMAIN-SUFFIX,cursor.com,🚀 节点选择
-  - DOMAIN-SUFFIX,cursor.sh,🚀 节点选择
-  - DOMAIN-SUFFIX,events.statsigapi.net,🚀 节点选择
-  - DOMAIN-SUFFIX,featuregates.org,🚀 节点选择
-  - DOMAIN-SUFFIX,gemini.google.com,🚀 节点选择
-  - DOMAIN-SUFFIX,grazie.ai,🚀 节点选择
-  - DOMAIN-SUFFIX,grazie.aws.intellij.net,🚀 节点选择
-  - DOMAIN-SUFFIX,identrust.com,🚀 节点选择
-  - DOMAIN-SUFFIX,intercom.io,🚀 节点选择
-  - DOMAIN-SUFFIX,intercomcdn.com,🚀 节点选择
-  - DOMAIN-SUFFIX,jetbrains.ai,🚀 节点选择
-  - DOMAIN-SUFFIX,makersuite.google.com,🚀 节点选择
-  - DOMAIN-SUFFIX,meta.ai,🚀 节点选择
-  - DOMAIN-SUFFIX,mistral.ai,🚀 节点选择
-  - DOMAIN-SUFFIX,oaistatic.com,🚀 节点选择
-  - DOMAIN-SUFFIX,oaiusercontent.com,🚀 节点选择
-  - DOMAIN-SUFFIX,openai.com,🚀 节点选择
-  - DOMAIN-SUFFIX,openaiapi-site.azureedge.net,🚀 节点选择
-  - DOMAIN-SUFFIX,perplexity.ai,🚀 节点选择
-  - DOMAIN-SUFFIX,sora.com,🚀 节点选择
-  - DOMAIN-SUFFIX,x.ai,🚀 节点选择
   - DOMAIN-KEYWORD,abematv.akamaized.net,🚀 节点选择
   - DOMAIN-SUFFIX,abema.io,🚀 节点选择
   - DOMAIN-SUFFIX,abema.tv,🚀 节点选择
@@ -9864,22 +9822,6 @@ rules:
   - DOMAIN-SUFFIX,olevod.io,🚀 节点选择
   - DOMAIN-SUFFIX,olevod.tv,🚀 节点选择
   - DOMAIN-SUFFIX,olevodtv.com,🚀 节点选择
-  - DOMAIN-KEYWORD,openai,🚀 节点选择
-  - DOMAIN-SUFFIX,auth0.com,🚀 节点选择
-  - DOMAIN-SUFFIX,challenges.cloudflare.com,🚀 节点选择
-  - DOMAIN-SUFFIX,chatgpt.com,🚀 节点选择
-  - DOMAIN-SUFFIX,client-api.arkoselabs.com,🚀 节点选择
-  - DOMAIN-SUFFIX,events.statsigapi.net,🚀 节点选择
-  - DOMAIN-SUFFIX,featuregates.org,🚀 节点选择
-  - DOMAIN-SUFFIX,identrust.com,🚀 节点选择
-  - DOMAIN-SUFFIX,intercom.io,🚀 节点选择
-  - DOMAIN-SUFFIX,intercomcdn.com,🚀 节点选择
-  - DOMAIN-SUFFIX,oaistatic.com,🚀 节点选择
-  - DOMAIN-SUFFIX,oaiusercontent.com,🚀 节点选择
-  - DOMAIN-SUFFIX,openai.com,🚀 节点选择
-  - DOMAIN-SUFFIX,openaiapi-site.azureedge.net,🚀 节点选择
-  - DOMAIN-SUFFIX,sentry.io,🚀 节点选择
-  - DOMAIN-SUFFIX,stripe.com,🚀 节点选择
   - DOMAIN-SUFFIX,pbs.org,🚀 节点选择
   - DOMAIN-SUFFIX,pandora.com,🚀 节点选择
   - DOMAIN-SUFFIX,phncdn.com,🚀 节点选择
@@ -9889,6 +9831,7 @@ rules:
   - DOMAIN-SUFFIX,qobuz.com,🚀 节点选择
   - DOMAIN-SUFFIX,p-cdn.us,🚀 节点选择
   - DOMAIN-SUFFIX,sndcdn.com,🚀 节点选择
+  - DOMAIN-SUFFIX,soundcloud.cloud,🚀 节点选择
   - DOMAIN-SUFFIX,soundcloud.com,🚀 节点选择
   - DOMAIN-KEYWORD,-spotify-,🚀 节点选择
   - DOMAIN-KEYWORD,spotify.com,🚀 节点选择
@@ -10107,6 +10050,61 @@ rules:
   - DOMAIN-SUFFIX,vimeo.com,🚀 节点选择
   - DOMAIN-SUFFIX,vine.co,🚀 节点选择
   - DOMAIN-SUFFIX,vox-cdn.com,🚀 节点选择
+  - DOMAIN,ai.google.dev,🚀 节点选择
+  - DOMAIN,aistudio.google.com,🚀 节点选择
+  - DOMAIN,api.githubcopilot.com,🚀 节点选择
+  - DOMAIN,api.groq.com,🚀 节点选择
+  - DOMAIN,api.together.xyz,🚀 节点选择
+  - DOMAIN,bard.google.com,🚀 节点选择
+  - DOMAIN,console.groq.com,🚀 节点选择
+  - DOMAIN,copilot-proxy.githubusercontent.com,🚀 节点选择
+  - DOMAIN,gemini.google.com,🚀 节点选择
+  - DOMAIN,geminiweb-pa.clients.google.com,🚀 节点选择
+  - DOMAIN,geminiweb-pa.clients6.google.com,🚀 节点选择
+  - DOMAIN,generativelanguage.googleapis.com,🚀 节点选择
+  - DOMAIN,notebooklm-pa.googleapis.com,🚀 节点选择
+  - DOMAIN,notebooklm.google.com,🚀 节点选择
+  - DOMAIN,sydney.bing.com,🚀 节点选择
+  - DOMAIN-KEYWORD,anthropic,🚀 节点选择
+  - DOMAIN-KEYWORD,antigravity,🚀 节点选择
+  - DOMAIN-KEYWORD,claude,🚀 节点选择
+  - DOMAIN-KEYWORD,openai,🚀 节点选择
+  - DOMAIN-SUFFIX,ai.azure.com,🚀 节点选择
+  - DOMAIN-SUFFIX,anthropic.com,🚀 节点选择
+  - DOMAIN-SUFFIX,auth0.com,🚀 节点选择
+  - DOMAIN-SUFFIX,bard.google.com,🚀 节点选择
+  - DOMAIN-SUFFIX,chatgpt.com,🚀 节点选择
+  - DOMAIN-SUFFIX,clau.de,🚀 节点选择
+  - DOMAIN-SUFFIX,claude.ai,🚀 节点选择
+  - DOMAIN-SUFFIX,claude.com,🚀 节点选择
+  - DOMAIN-SUFFIX,claudeusercontent.com,🚀 节点选择
+  - DOMAIN-SUFFIX,client-api.arkoselabs.com,🚀 节点选择
+  - DOMAIN-SUFFIX,copilot.cloud.microsoft,🚀 节点选择
+  - DOMAIN-SUFFIX,copilot.microsoft.com,🚀 节点选择
+  - DOMAIN-SUFFIX,cursor.com,🚀 节点选择
+  - DOMAIN-SUFFIX,cursor.sh,🚀 节点选择
+  - DOMAIN-SUFFIX,events.statsigapi.net,🚀 节点选择
+  - DOMAIN-SUFFIX,featuregates.org,🚀 节点选择
+  - DOMAIN-SUFFIX,gemini.google.com,🚀 节点选择
+  - DOMAIN-SUFFIX,grazie.ai,🚀 节点选择
+  - DOMAIN-SUFFIX,grazie.aws.intellij.net,🚀 节点选择
+  - DOMAIN-SUFFIX,grok.com,🚀 节点选择
+  - DOMAIN-SUFFIX,identrust.com,🚀 节点选择
+  - DOMAIN-SUFFIX,intercom.io,🚀 节点选择
+  - DOMAIN-SUFFIX,intercomcdn.com,🚀 节点选择
+  - DOMAIN-SUFFIX,jetbrains.ai,🚀 节点选择
+  - DOMAIN-SUFFIX,makersuite.google.com,🚀 节点选择
+  - DOMAIN-SUFFIX,meta.ai,🚀 节点选择
+  - DOMAIN-SUFFIX,mistral.ai,🚀 节点选择
+  - DOMAIN-SUFFIX,notebooklm.google,🚀 节点选择
+  - DOMAIN-SUFFIX,notebooklm.google.com,🚀 节点选择
+  - DOMAIN-SUFFIX,oaistatic.com,🚀 节点选择
+  - DOMAIN-SUFFIX,oaiusercontent.com,🚀 节点选择
+  - DOMAIN-SUFFIX,openai.com,🚀 节点选择
+  - DOMAIN-SUFFIX,openaiapi-site.azureedge.net,🚀 节点选择
+  - DOMAIN-SUFFIX,perplexity.ai,🚀 节点选择
+  - DOMAIN-SUFFIX,sora.com,🚀 节点选择
+  - DOMAIN-SUFFIX,x.ai,🚀 节点选择
   - DOMAIN-SUFFIX,amazon.co.jp,🚀 节点选择
   - DOMAIN-SUFFIX,amazon.com,🚀 节点选择
   - DOMAIN-SUFFIX,amazonaws.com,🚀 节点选择
@@ -10256,8 +10254,23 @@ rules:
   - IP-CIDR,119.235.236.0/23,🚀 节点选择,no-resolve
   - IP-CIDR,147.92.128.0/17,🚀 节点选择,no-resolve
   - IP-CIDR,203.104.128.0/19,🚀 节点选择,no-resolve
-  - DOMAIN-SUFFIX,openai.com,🚀 节点选择
+  - DOMAIN-KEYWORD,openai,🚀 节点选择
+  - DOMAIN-SUFFIX,auth0.com,🚀 节点选择
   - DOMAIN-SUFFIX,challenges.cloudflare.com,🚀 节点选择
+  - DOMAIN-SUFFIX,chatgpt.com,🚀 节点选择
+  - DOMAIN-SUFFIX,client-api.arkoselabs.com,🚀 节点选择
+  - DOMAIN-SUFFIX,events.statsigapi.net,🚀 节点选择
+  - DOMAIN-SUFFIX,featuregates.org,🚀 节点选择
+  - DOMAIN-SUFFIX,identrust.com,🚀 节点选择
+  - DOMAIN-SUFFIX,intercom.io,🚀 节点选择
+  - DOMAIN-SUFFIX,intercomcdn.com,🚀 节点选择
+  - DOMAIN-SUFFIX,oaistatic.com,🚀 节点选择
+  - DOMAIN-SUFFIX,oaiusercontent.com,🚀 节点选择
+  - DOMAIN-SUFFIX,openai.com,🚀 节点选择
+  - DOMAIN-SUFFIX,openaiapi-site.azureedge.net,🚀 节点选择
+  - DOMAIN-SUFFIX,sentry.io,🚀 节点选择
+  - DOMAIN-SUFFIX,sora.com,🚀 节点选择
+  - DOMAIN-SUFFIX,stripe.com,🚀 节点选择
   - DOMAIN-KEYWORD,1drv,🚀 节点选择
   - DOMAIN-KEYWORD,onedrive,🚀 节点选择
   - DOMAIN-KEYWORD,skydrive,🚀 节点选择
@@ -10311,7 +10324,6 @@ rules:
   - DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择
   - DOMAIN-SUFFIX,steamgames.com,🚀 节点选择
   - DOMAIN-SUFFIX,steampowered.com,🚀 节点选择
-  - DOMAIN-SUFFIX,steamserver.net,🚀 节点选择
   - DOMAIN-SUFFIX,steamstatic.com,🚀 节点选择
   - DOMAIN-SUFFIX,steamstat.us,🚀 节点选择
   - DOMAIN,steambroadcast.akamaized.net,🚀 节点选择
@@ -10697,6 +10709,7 @@ rules:
   - DOMAIN,wmsjsteam.com,🎯 全球直连
   - DOMAIN,dl.steam.clngaa.com,🎯 全球直连
   - DOMAIN,dl.steam.ksyna.com,🎯 全球直连
+  - DOMAIN,gstore.val.manlaxy.com,🎯 全球直连
   - DOMAIN,st.dl.bscstorage.net,🎯 全球直连
   - DOMAIN,st.dl.eccdnx.com,🎯 全球直连
   - DOMAIN,st.dl.pinyuncloud.com,🎯 全球直连
@@ -10705,6 +10718,7 @@ rules:
   - DOMAIN,steampowered.com.8686c.com,🎯 全球直连
   - DOMAIN,steamstatic.com.8686c.com,🎯 全球直连
   - DOMAIN-SUFFIX,foxmail.com,🎯 全球直连
+  - DOMAIN-SUFFIX,gcloudsvcs.com,🎯 全球直连
   - DOMAIN-SUFFIX,gtimg.com,🎯 全球直连
   - DOMAIN-SUFFIX,idqqimg.com,🎯 全球直连
   - DOMAIN-SUFFIX,igamecj.com,🎯 全球直连
@@ -11015,6 +11029,12 @@ rules:
   - DOMAIN-SUFFIX,zhuihd.com,🎯 全球直连
   - DOMAIN-SUFFIX,cmbchina.com,🎯 全球直连
   - DOMAIN-SUFFIX,95516.com,🎯 全球直连
+  - DOMAIN,cn.download.nvidia.com,🎯 全球直连
+  - DOMAIN-SUFFIX,made-in-china.com,🎯 全球直连
+  - DOMAIN-SUFFIX,micstatic.com,🎯 全球直连
+  - DOMAIN-SUFFIX,focuschina.com,🎯 全球直连
+  - DOMAIN-SUFFIX,vemic.com,🎯 全球直连
+  - DOMAIN-SUFFIX,trademessenger.com,🎯 全球直连
   - IP-CIDR,8.128.0.0/10,🎯 全球直连,no-resolve
   - IP-CIDR,8.209.32.0/22,🎯 全球直连,no-resolve
   - IP-CIDR,8.209.40.0/21,🎯 全球直连,no-resolve
@@ -11239,7 +11259,6 @@ rules:
   - IP-CIDR,31.43.179.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,44.31.142.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,45.12.30.0/23,☁️ CloudFlareCDN,no-resolve
-  - IP-CIDR,45.80.108.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,45.80.110.0/23,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,45.81.58.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,45.85.118.0/23,☁️ CloudFlareCDN,no-resolve
@@ -11268,7 +11287,6 @@ rules:
   - IP-CIDR,74.205.180.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,77.37.33.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,77.74.228.0/24,☁️ CloudFlareCDN,no-resolve
-  - IP-CIDR,77.75.199.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,77.232.140.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,80.93.202.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,83.118.224.0/22,☁️ CloudFlareCDN,no-resolve
@@ -11301,7 +11319,6 @@ rules:
   - IP-CIDR,103.169.142.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,103.172.110.0/23,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,104.36.195.0/24,☁️ CloudFlareCDN,no-resolve
-  - IP-CIDR,104.129.164.0/22,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,104.234.239.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,104.239.72.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,104.254.140.0/24,☁️ CloudFlareCDN,no-resolve
@@ -11459,6 +11476,7 @@ rules:
   - IP-CIDR,5.83.149.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,5.172.33.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,5.226.183.0/24,☁️ CloudFlareCDN,no-resolve
+  - IP-CIDR,5.230.162.0/23,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,5.252.81.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,8.6.112.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,8.6.144.0/23,☁️ CloudFlareCDN,no-resolve
@@ -11661,7 +11679,6 @@ rules:
   - IP-CIDR,78.128.122.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,79.182.131.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,79.183.146.0/24,☁️ CloudFlareCDN,no-resolve
-  - IP-CIDR,80.68.216.0/21,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,80.174.2.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,80.240.93.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,82.21.82.0/24,☁️ CloudFlareCDN,no-resolve
@@ -11693,7 +11710,6 @@ rules:
   - IP-CIDR,91.192.106.0/23,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,91.213.221.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,91.224.186.0/24,☁️ CloudFlareCDN,no-resolve
-  - IP-CIDR,92.44.1.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,93.95.19.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,93.118.176.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,93.118.189.0/24,☁️ CloudFlareCDN,no-resolve
@@ -11812,7 +11828,11 @@ rules:
   - IP-CIDR,104.23.124.0/22,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,104.23.128.0/22,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,104.23.132.0/23,☁️ CloudFlareCDN,no-resolve
+  - IP-CIDR,104.23.135.0/24,☁️ CloudFlareCDN,no-resolve
+  - IP-CIDR,104.23.136.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,104.23.140.0/23,☁️ CloudFlareCDN,no-resolve
+  - IP-CIDR,104.23.145.0/24,☁️ CloudFlareCDN,no-resolve
+  - IP-CIDR,104.23.146.0/23,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,104.23.160.0/20,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,104.23.176.0/23,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,104.23.178.0/24,☁️ CloudFlareCDN,no-resolve
@@ -11893,6 +11913,7 @@ rules:
   - IP-CIDR,138.249.21.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,138.249.126.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,138.249.148.0/24,☁️ CloudFlareCDN,no-resolve
+  - IP-CIDR,140.233.161.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,140.233.163.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,140.233.180.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,141.101.65.0/24,☁️ CloudFlareCDN,no-resolve
@@ -11926,11 +11947,14 @@ rules:
   - IP-CIDR,144.225.90.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,145.63.64.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,145.224.255.0/24,☁️ CloudFlareCDN,no-resolve
+  - IP-CIDR,145.243.220.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,146.19.108.0/24,☁️ CloudFlareCDN,no-resolve
+  - IP-CIDR,146.247.119.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,147.189.42.0/23,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,148.135.194.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,148.224.60.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,148.227.167.0/24,☁️ CloudFlareCDN,no-resolve
+  - IP-CIDR,149.104.63.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,149.112.78.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,150.48.128.0/18,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,151.243.133.0/24,☁️ CloudFlareCDN,no-resolve
@@ -11958,11 +11982,12 @@ rules:
   - IP-CIDR,156.224.73.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,156.234.250.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,156.238.181.0/24,☁️ CloudFlareCDN,no-resolve
-  - IP-CIDR,156.243.83.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,156.246.69.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,156.246.70.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,157.96.22.0/24,☁️ CloudFlareCDN,no-resolve
+  - IP-CIDR,158.94.212.0/23,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,159.53.1.0/24,☁️ CloudFlareCDN,no-resolve
+  - IP-CIDR,159.53.2.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,159.242.242.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,161.115.162.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,161.248.134.0/23,☁️ CloudFlareCDN,no-resolve
@@ -12064,9 +12089,7 @@ rules:
   - IP-CIDR,165.101.60.0/23,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,166.88.240.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,167.1.137.0/24,☁️ CloudFlareCDN,no-resolve
-  - IP-CIDR,167.74.92.0/22,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,167.74.130.0/24,☁️ CloudFlareCDN,no-resolve
-  - IP-CIDR,167.74.142.0/23,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,167.148.84.0/23,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,167.182.119.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,168.151.31.0/24,☁️ CloudFlareCDN,no-resolve
@@ -12124,7 +12147,7 @@ rules:
   - IP-CIDR,172.68.16.0/20,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.68.32.0/22,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.68.36.0/24,☁️ CloudFlareCDN,no-resolve
-  - IP-CIDR,172.68.38.0/23,☁️ CloudFlareCDN,no-resolve
+  - IP-CIDR,172.68.39.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.68.41.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.68.42.0/23,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.68.46.0/24,☁️ CloudFlareCDN,no-resolve
@@ -12196,7 +12219,6 @@ rules:
   - IP-CIDR,172.69.6.0/23,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.69.8.0/22,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.69.12.0/24,☁️ CloudFlareCDN,no-resolve
-  - IP-CIDR,172.69.15.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.69.17.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.69.19.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.69.21.0/24,☁️ CloudFlareCDN,no-resolve
@@ -12216,6 +12238,7 @@ rules:
   - IP-CIDR,172.69.72.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.69.74.0/23,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.69.79.0/24,☁️ CloudFlareCDN,no-resolve
+  - IP-CIDR,172.69.80.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.69.82.0/23,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.69.86.0/23,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.69.88.0/24,☁️ CloudFlareCDN,no-resolve
@@ -12235,9 +12258,11 @@ rules:
   - IP-CIDR,172.69.120.0/22,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.69.125.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.69.127.0/24,☁️ CloudFlareCDN,no-resolve
-  - IP-CIDR,172.69.128.0/21,☁️ CloudFlareCDN,no-resolve
+  - IP-CIDR,172.69.129.0/24,☁️ CloudFlareCDN,no-resolve
+  - IP-CIDR,172.69.130.0/23,☁️ CloudFlareCDN,no-resolve
+  - IP-CIDR,172.69.132.0/22,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.69.136.0/22,☁️ CloudFlareCDN,no-resolve
-  - IP-CIDR,172.69.140.0/24,☁️ CloudFlareCDN,no-resolve
+  - IP-CIDR,172.69.140.0/23,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.69.143.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.69.144.0/23,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.69.147.0/24,☁️ CloudFlareCDN,no-resolve
@@ -12250,7 +12275,6 @@ rules:
   - IP-CIDR,172.69.164.0/23,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.69.166.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.69.168.0/23,☁️ CloudFlareCDN,no-resolve
-  - IP-CIDR,172.69.171.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.69.174.0/23,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.69.176.0/22,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.69.180.0/23,☁️ CloudFlareCDN,no-resolve
@@ -12264,7 +12288,8 @@ rules:
   - IP-CIDR,172.69.206.0/23,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.69.208.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.69.211.0/24,☁️ CloudFlareCDN,no-resolve
-  - IP-CIDR,172.69.212.0/22,☁️ CloudFlareCDN,no-resolve
+  - IP-CIDR,172.69.212.0/24,☁️ CloudFlareCDN,no-resolve
+  - IP-CIDR,172.69.214.0/23,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.69.216.0/23,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.69.219.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.69.220.0/22,☁️ CloudFlareCDN,no-resolve
@@ -12277,6 +12302,7 @@ rules:
   - IP-CIDR,172.69.245.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.69.246.0/23,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.69.248.0/22,☁️ CloudFlareCDN,no-resolve
+  - IP-CIDR,172.69.253.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.70.32.0/20,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.70.48.0/21,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.70.56.0/24,☁️ CloudFlareCDN,no-resolve
@@ -12295,7 +12321,6 @@ rules:
   - IP-CIDR,172.70.128.0/20,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.70.144.0/22,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.70.149.0/24,☁️ CloudFlareCDN,no-resolve
-  - IP-CIDR,172.70.154.0/23,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.70.156.0/23,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.70.159.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.70.160.0/22,☁️ CloudFlareCDN,no-resolve
@@ -12364,7 +12389,6 @@ rules:
   - IP-CIDR,172.71.216.0/22,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.71.221.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.71.222.0/23,☁️ CloudFlareCDN,no-resolve
-  - IP-CIDR,172.71.228.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.71.232.0/21,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.71.240.0/23,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,172.71.242.0/24,☁️ CloudFlareCDN,no-resolve
@@ -12481,6 +12505,7 @@ rules:
   - IP-CIDR,198.41.240.0/23,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,198.41.242.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,198.52.36.0/24,☁️ CloudFlareCDN,no-resolve
+  - IP-CIDR,198.102.236.0/22,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,198.148.174.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,198.200.167.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,198.217.251.0/24,☁️ CloudFlareCDN,no-resolve
@@ -12493,6 +12518,7 @@ rules:
   - IP-CIDR,200.102.177.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,200.218.32.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,201.4.29.0/24,☁️ CloudFlareCDN,no-resolve
+  - IP-CIDR,201.15.212.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,202.27.69.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,202.49.114.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,202.58.111.0/24,☁️ CloudFlareCDN,no-resolve
@@ -12511,6 +12537,7 @@ rules:
   - IP-CIDR,204.153.16.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,204.195.192.0/18,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,205.203.78.0/24,☁️ CloudFlareCDN,no-resolve
+  - IP-CIDR,205.234.120.0/24,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,206.15.50.0/23,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,206.15.54.0/23,☁️ CloudFlareCDN,no-resolve
   - IP-CIDR,206.15.56.0/21,☁️ CloudFlareCDN,no-resolve
