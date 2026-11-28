@@ -35,24 +35,24 @@ proxies:
   - {name: "📢 https://t.me/irnova", server: 192.0.2.1, port: 443, type: vmess, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, alterId: 0, cipher: auto, tls: true, servername: "lunar-finch-f1d7-70f08909.pages.dev", network: ws, ws-opts: {path: "/?fake=1", headers: {Host: "lunar-finch-f1d7-70f08909.pages.dev"}}, udp: false}
   - {name: "📊 0.00GB / 9999GB (0%)  |  📅 2099-01-01", server: 192.0.2.1, port: 443, type: vmess, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, alterId: 0, cipher: auto, tls: true, servername: "lunar-finch-f1d7-70f08909.pages.dev", network: ws, ws-opts: {path: "/?fake=1", headers: {Host: "lunar-finch-f1d7-70f08909.pages.dev"}}, udp: false}
   - {name: "سرویس رایگان نوا @irnova lunar-finch-f1d7-70f08909.pages.dev:443 [VLESS]", server: lunar-finch-f1d7-70f08909.pages.dev, port: 443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 172.67.251.156:2053 [VLESS]", server: 172.67.251.156, port: 2053, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 172.64.67.159:2096 [VLESS]", server: 172.64.67.159, port: 2096, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 172.64.153.220:8443 [VLESS]", server: 172.64.153.220, port: 8443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 104.18.33.186:443 [VLESS]", server: 104.18.33.186, port: 443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 104.17.153.63:8443 [VLESS]", server: 104.17.153.63, port: 8443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 172.64.146.148:2096 [VLESS]", server: 172.64.146.148, port: 2096, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 162.159.138.173:2083 [VLESS]", server: 162.159.138.173, port: 2083, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 172.64.154.118:2087 [VLESS]", server: 172.64.154.118, port: 2087, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 104.17.171.94:8443 [VLESS]", server: 104.17.171.94, port: 8443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 172.64.151.61:2053 [VLESS]", server: 172.64.151.61, port: 2053, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 104.17.118.239:443 [VLESS]", server: 104.17.118.239, port: 443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 104.18.47.76:2096 [VLESS]", server: 104.18.47.76, port: 2096, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 104.17.140.193:8443 [VLESS]", server: 104.17.140.193, port: 8443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 104.17.187.142:2096 [VLESS]", server: 104.17.187.142, port: 2096, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 172.64.153.250:443 [VLESS]", server: 172.64.153.250, port: 443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 104.18.47.88:8443 [VLESS]", server: 104.18.47.88, port: 8443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS]", server: 104.18.0.0, port: 443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 104.17.177.18:443 [VLESS]", server: 104.17.177.18, port: 443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 172.67.163.197:2096 [VLESS]", server: 172.67.163.197, port: 2096, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 162.159.152.250:8443 [VLESS]", server: 162.159.152.250, port: 8443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 172.67.74.238:2053 [VLESS]", server: 172.67.74.238, port: 2053, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 104.19.17.56:2083 [VLESS]", server: 104.19.17.56, port: 2083, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 172.67.156.44:2053 [VLESS]", server: 172.67.156.44, port: 2053, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 141.101.113.218:8443 [VLESS]", server: 141.101.113.218, port: 8443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 104.19.17.106:2053 [VLESS]", server: 104.19.17.106, port: 2053, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 162.159.33.160:2087 [VLESS]", server: 162.159.33.160, port: 2087, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 162.159.152.253:2053 [VLESS]", server: 162.159.152.253, port: 2053, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 162.159.148.135:443 [VLESS]", server: 162.159.148.135, port: 443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 172.64.153.198:2053 [VLESS]", server: 172.64.153.198, port: 2053, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 162.159.236.102:443 [VLESS]", server: 162.159.236.102, port: 443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 162.159.152.227:8443 [VLESS]", server: 162.159.152.227, port: 8443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 162.159.138.1:2053 [VLESS]", server: 162.159.138.1, port: 2053, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 104.19.46.12:2096 [VLESS]", server: 104.19.46.12, port: 2096, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
   - {name: "سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS]", server: 104.18.1.1, port: 2053, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS]", server: 104.18.0.0, port: 443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: false, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: /ebb2b87b56b7/proxyip=198.199.84.192, headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
 proxy-groups:
   - name: 🚀 节点选择
     type: select
@@ -64,24 +64,24 @@ proxy-groups:
       - 🔮 负载均衡
       - DIRECT
       - سرویس رایگان نوا @irnova lunar-finch-f1d7-70f08909.pages.dev:443 [VLESS]
-      - سرویس رایگان نوا @irnova 172.67.251.156:2053 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.67.159:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.153.220:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.18.33.186:443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.153.63:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.146.148:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 162.159.138.173:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.154.118:2087 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.171.94:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.151.61:2053 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.118.239:443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.18.47.76:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.140.193:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.187.142:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.153.250:443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.18.47.88:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.177.18:443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.67.163.197:2096 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.152.250:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.67.74.238:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 104.19.17.56:2083 [VLESS]
+      - سرویس رایگان نوا @irnova 172.67.156.44:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 141.101.113.218:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.19.17.106:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.33.160:2087 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.152.253:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.148.135:443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.153.198:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.236.102:443 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.152.227:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.138.1:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 104.19.46.12:2096 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS]
   - name: ♻️ 自动选择
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -89,48 +89,48 @@ proxy-groups:
     tolerance: 50
     proxies:
       - سرویس رایگان نوا @irnova lunar-finch-f1d7-70f08909.pages.dev:443 [VLESS]
-      - سرویس رایگان نوا @irnova 172.67.251.156:2053 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.67.159:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.153.220:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.18.33.186:443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.153.63:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.146.148:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 162.159.138.173:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.154.118:2087 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.171.94:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.151.61:2053 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.118.239:443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.18.47.76:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.140.193:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.187.142:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.153.250:443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.18.47.88:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.177.18:443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.67.163.197:2096 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.152.250:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.67.74.238:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 104.19.17.56:2083 [VLESS]
+      - سرویس رایگان نوا @irnova 172.67.156.44:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 141.101.113.218:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.19.17.106:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.33.160:2087 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.152.253:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.148.135:443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.153.198:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.236.102:443 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.152.227:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.138.1:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 104.19.46.12:2096 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS]
   - name: 🔯 故障转移
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 180
     proxies:
       - سرویس رایگان نوا @irnova lunar-finch-f1d7-70f08909.pages.dev:443 [VLESS]
-      - سرویس رایگان نوا @irnova 172.67.251.156:2053 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.67.159:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.153.220:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.18.33.186:443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.153.63:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.146.148:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 162.159.138.173:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.154.118:2087 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.171.94:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.151.61:2053 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.118.239:443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.18.47.76:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.140.193:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.187.142:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.153.250:443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.18.47.88:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.177.18:443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.67.163.197:2096 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.152.250:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.67.74.238:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 104.19.17.56:2083 [VLESS]
+      - سرویس رایگان نوا @irnova 172.67.156.44:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 141.101.113.218:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.19.17.106:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.33.160:2087 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.152.253:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.148.135:443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.153.198:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.236.102:443 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.152.227:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.138.1:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 104.19.46.12:2096 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS]
   - name: 🔮 负载均衡
     type: load-balance
     strategy: consistent-hashing
@@ -138,24 +138,24 @@ proxy-groups:
     interval: 180
     proxies:
       - سرویس رایگان نوا @irnova lunar-finch-f1d7-70f08909.pages.dev:443 [VLESS]
-      - سرویس رایگان نوا @irnova 172.67.251.156:2053 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.67.159:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.153.220:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.18.33.186:443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.153.63:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.146.148:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 162.159.138.173:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.154.118:2087 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.171.94:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.151.61:2053 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.118.239:443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.18.47.76:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.140.193:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.187.142:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.153.250:443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.18.47.88:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.177.18:443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.67.163.197:2096 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.152.250:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.67.74.238:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 104.19.17.56:2083 [VLESS]
+      - سرویس رایگان نوا @irnova 172.67.156.44:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 141.101.113.218:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.19.17.106:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.33.160:2087 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.152.253:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.148.135:443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.153.198:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.236.102:443 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.152.227:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.138.1:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 104.19.46.12:2096 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS]
   - name: 🎯 全球直连
     type: select
     proxies:
@@ -182,24 +182,24 @@ proxy-groups:
       - 🔯 故障转移
       - 🔮 负载均衡
       - سرویس رایگان نوا @irnova lunar-finch-f1d7-70f08909.pages.dev:443 [VLESS]
-      - سرویس رایگان نوا @irnova 172.67.251.156:2053 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.67.159:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.153.220:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.18.33.186:443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.153.63:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.146.148:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 162.159.138.173:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.154.118:2087 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.171.94:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.151.61:2053 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.118.239:443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.18.47.76:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.140.193:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.187.142:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.153.250:443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.18.47.88:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.177.18:443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.67.163.197:2096 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.152.250:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.67.74.238:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 104.19.17.56:2083 [VLESS]
+      - سرویس رایگان نوا @irnova 172.67.156.44:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 141.101.113.218:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.19.17.106:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.33.160:2087 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.152.253:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.148.135:443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.153.198:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.236.102:443 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.152.227:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.138.1:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 104.19.46.12:2096 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS]
   - name: ☁️ CloudFlareCDN
     type: select
     proxies:
@@ -212,24 +212,24 @@ proxy-groups:
       - 🔯 故障转移
       - 🔮 负载均衡
       - سرویس رایگان نوا @irnova lunar-finch-f1d7-70f08909.pages.dev:443 [VLESS]
-      - سرویس رایگان نوا @irnova 172.67.251.156:2053 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.67.159:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.153.220:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.18.33.186:443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.153.63:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.146.148:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 162.159.138.173:2083 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.154.118:2087 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.171.94:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.151.61:2053 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.118.239:443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.18.47.76:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.140.193:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.17.187.142:2096 [VLESS]
-      - سرویس رایگان نوا @irnova 172.64.153.250:443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.18.47.88:8443 [VLESS]
-      - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.17.177.18:443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.67.163.197:2096 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.152.250:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.67.74.238:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 104.19.17.56:2083 [VLESS]
+      - سرویس رایگان نوا @irnova 172.67.156.44:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 141.101.113.218:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.19.17.106:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.33.160:2087 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.152.253:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.148.135:443 [VLESS]
+      - سرویس رایگان نوا @irnova 172.64.153.198:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.236.102:443 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.152.227:8443 [VLESS]
+      - سرویس رایگان نوا @irnova 162.159.138.1:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 104.19.46.12:2096 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS]
+      - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS]
 rules:
 # IRANIAN DIRECT RULES
   - DOMAIN-SUFFIX,ir,DIRECT
