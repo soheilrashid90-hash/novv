@@ -105,8 +105,134 @@
     },
     {
       "type": "trojan",
-      "tag": "سرویس رایگان نوا @irnova 162.159.138.42:2053 [TROJAN]",
-      "server": "162.159.138.42",
+      "tag": "سرویس رایگان نوا @irnova 172.67.156.221:2083 [TROJAN]",
+      "server": "172.67.156.221",
+      "server_port": 2083,
+      "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
+      "transport": {
+        "type": "ws",
+        "path": "/ebb2b87b56b7/proxyip=198.199.84.192?ed=2560",
+        "headers": {
+          "Host": "lunar-finch-f1d7-70f08909.pages.dev"
+        }
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "lunar-finch-f1d7-70f08909.pages.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "سرویس رایگان نوا @irnova 172.64.151.97:2087 [SS]",
+      "server": "172.64.151.97",
+      "server_port": 2087,
+      "method": "aes-128-gcm",
+      "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
+      "plugin": "v2ray-plugin",
+      "plugin_opts": "mode=websocket;host=lunar-finch-f1d7-70f08909.pages.dev;path=/ebb2b87b56b7/proxyip\\=198.199.84.192?enc\\=aes-128-gcm&ed\\=2560;tls",
+      "tls": {
+        "enabled": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "سرویس رایگان نوا @irnova 162.159.148.63:8443 [VLESS]",
+      "server": "162.159.148.63",
+      "server_port": 8443,
+      "uuid": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
+      "transport": {
+        "path": "/ebb2b87b56b7/proxyip=198.199.84.192?ed=2560",
+        "type": "ws",
+        "headers": {
+          "Host": "lunar-finch-f1d7-70f08909.pages.dev"
+        }
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "lunar-finch-f1d7-70f08909.pages.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "سرویس رایگان نوا @irnova 162.159.138.238:2096 [TROJAN]",
+      "server": "162.159.138.238",
+      "server_port": 2096,
+      "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
+      "transport": {
+        "type": "ws",
+        "path": "/ebb2b87b56b7/proxyip=198.199.84.192?ed=2560",
+        "headers": {
+          "Host": "lunar-finch-f1d7-70f08909.pages.dev"
+        }
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "lunar-finch-f1d7-70f08909.pages.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "سرویس رایگان نوا @irnova 104.19.34.51:2087 [SS]",
+      "server": "104.19.34.51",
+      "server_port": 2087,
+      "method": "aes-128-gcm",
+      "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
+      "plugin": "v2ray-plugin",
+      "plugin_opts": "mode=websocket;host=lunar-finch-f1d7-70f08909.pages.dev;path=/ebb2b87b56b7/proxyip\\=198.199.84.192?enc\\=aes-128-gcm&ed\\=2560;tls",
+      "tls": {
+        "enabled": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "سرویس رایگان نوا @irnova 104.19.58.164:2053 [VLESS]",
+      "server": "104.19.58.164",
+      "server_port": 2053,
+      "uuid": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
+      "transport": {
+        "path": "/ebb2b87b56b7/proxyip=198.199.84.192?ed=2560",
+        "type": "ws",
+        "headers": {
+          "Host": "lunar-finch-f1d7-70f08909.pages.dev"
+        }
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "lunar-finch-f1d7-70f08909.pages.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "سرویس رایگان نوا @irnova 162.159.158.215:2053 [TROJAN]",
+      "server": "162.159.158.215",
       "server_port": 2053,
       "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
       "transport": {
@@ -128,8 +254,8 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "سرویس رایگان نوا @irnova 108.162.198.51:443 [SS]",
-      "server": "108.162.198.51",
+      "tag": "سرویس رایگان نوا @irnova 104.17.185.192:443 [SS]",
+      "server": "104.17.185.192",
       "server_port": 443,
       "method": "aes-128-gcm",
       "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
@@ -145,9 +271,9 @@
     },
     {
       "type": "vless",
-      "tag": "سرویس رایگان نوا @irnova 104.18.41.91:2083 [VLESS]",
-      "server": "104.18.41.91",
-      "server_port": 2083,
+      "tag": "سرویس رایگان نوا @irnova 172.66.208.154:2096 [VLESS]",
+      "server": "172.66.208.154",
+      "server_port": 2096,
       "uuid": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
       "transport": {
         "path": "/ebb2b87b56b7/proxyip=198.199.84.192?ed=2560",
@@ -168,8 +294,8 @@
     },
     {
       "type": "trojan",
-      "tag": "سرویس رایگان نوا @irnova 104.19.168.118:8443 [TROJAN]",
-      "server": "104.19.168.118",
+      "tag": "سرویس رایگان نوا @irnova 104.17.140.30:8443 [TROJAN]",
+      "server": "104.17.140.30",
       "server_port": 8443,
       "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
       "transport": {
@@ -191,135 +317,9 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "سرویس رایگان نوا @irnova 198.41.208.171:2083 [SS]",
-      "server": "198.41.208.171",
-      "server_port": 2083,
-      "method": "aes-128-gcm",
-      "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
-      "plugin": "v2ray-plugin",
-      "plugin_opts": "mode=websocket;host=lunar-finch-f1d7-70f08909.pages.dev;path=/ebb2b87b56b7/proxyip\\=198.199.84.192?enc\\=aes-128-gcm&ed\\=2560;tls",
-      "tls": {
-        "enabled": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "سرویس رایگان نوا @irnova 104.17.102.189:2083 [VLESS]",
-      "server": "104.17.102.189",
-      "server_port": 2083,
-      "uuid": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
-      "transport": {
-        "path": "/ebb2b87b56b7/proxyip=198.199.84.192?ed=2560",
-        "type": "ws",
-        "headers": {
-          "Host": "lunar-finch-f1d7-70f08909.pages.dev"
-        }
-      },
-      "tls": {
-        "enabled": true,
-        "server_name": "lunar-finch-f1d7-70f08909.pages.dev",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "سرویس رایگان نوا @irnova 108.162.198.214:2096 [TROJAN]",
-      "server": "108.162.198.214",
-      "server_port": 2096,
-      "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
-      "transport": {
-        "type": "ws",
-        "path": "/ebb2b87b56b7/proxyip=198.199.84.192?ed=2560",
-        "headers": {
-          "Host": "lunar-finch-f1d7-70f08909.pages.dev"
-        }
-      },
-      "tls": {
-        "enabled": true,
-        "server_name": "lunar-finch-f1d7-70f08909.pages.dev",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "سرویس رایگان نوا @irnova 172.66.208.32:2087 [SS]",
-      "server": "172.66.208.32",
-      "server_port": 2087,
-      "method": "aes-128-gcm",
-      "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
-      "plugin": "v2ray-plugin",
-      "plugin_opts": "mode=websocket;host=lunar-finch-f1d7-70f08909.pages.dev;path=/ebb2b87b56b7/proxyip\\=198.199.84.192?enc\\=aes-128-gcm&ed\\=2560;tls",
-      "tls": {
-        "enabled": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "سرویس رایگان نوا @irnova 172.64.153.150:2053 [VLESS]",
-      "server": "172.64.153.150",
-      "server_port": 2053,
-      "uuid": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
-      "transport": {
-        "path": "/ebb2b87b56b7/proxyip=198.199.84.192?ed=2560",
-        "type": "ws",
-        "headers": {
-          "Host": "lunar-finch-f1d7-70f08909.pages.dev"
-        }
-      },
-      "tls": {
-        "enabled": true,
-        "server_name": "lunar-finch-f1d7-70f08909.pages.dev",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "سرویس رایگان نوا @irnova 172.64.67.71:443 [TROJAN]",
-      "server": "172.64.67.71",
+      "tag": "سرویس رایگان نوا @irnova 172.67.154.184:443 [SS]",
+      "server": "172.67.154.184",
       "server_port": 443,
-      "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
-      "transport": {
-        "type": "ws",
-        "path": "/ebb2b87b56b7/proxyip=198.199.84.192?ed=2560",
-        "headers": {
-          "Host": "lunar-finch-f1d7-70f08909.pages.dev"
-        }
-      },
-      "tls": {
-        "enabled": true,
-        "server_name": "lunar-finch-f1d7-70f08909.pages.dev",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "سرویس رایگان نوا @irnova 162.159.138.128:2087 [SS]",
-      "server": "162.159.138.128",
-      "server_port": 2087,
       "method": "aes-128-gcm",
       "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
       "plugin": "v2ray-plugin",
@@ -334,9 +334,9 @@
     },
     {
       "type": "vless",
-      "tag": "سرویس رایگان نوا @irnova 104.17.52.150:2083 [VLESS]",
-      "server": "104.17.52.150",
-      "server_port": 2083,
+      "tag": "سرویس رایگان نوا @irnova 104.17.138.62:443 [VLESS]",
+      "server": "104.17.138.62",
+      "server_port": 443,
       "uuid": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
       "transport": {
         "path": "/ebb2b87b56b7/proxyip=198.199.84.192?ed=2560",
@@ -357,8 +357,8 @@
     },
     {
       "type": "trojan",
-      "tag": "سرویس رایگان نوا @irnova 172.67.163.241:2053 [TROJAN]",
-      "server": "172.67.163.241",
+      "tag": "سرویس رایگان نوا @irnova 104.17.132.148:2053 [TROJAN]",
+      "server": "104.17.132.148",
       "server_port": 2053,
       "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
       "transport": {
@@ -380,9 +380,9 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "سرویس رایگان نوا @irnova 104.18.33.252:2096 [SS]",
-      "server": "104.18.33.252",
-      "server_port": 2096,
+      "tag": "سرویس رایگان نوا @irnova 104.26.14.68:2087 [SS]",
+      "server": "104.26.14.68",
+      "server_port": 2087,
       "method": "aes-128-gcm",
       "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
       "plugin": "v2ray-plugin",
@@ -397,9 +397,9 @@
     },
     {
       "type": "vless",
-      "tag": "سرویس رایگان نوا @irnova 172.66.0.133:443 [VLESS]",
-      "server": "172.66.0.133",
-      "server_port": 443,
+      "tag": "سرویس رایگان نوا @irnova 104.17.138.113:2083 [VLESS]",
+      "server": "104.17.138.113",
+      "server_port": 2083,
       "uuid": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
       "transport": {
         "path": "/ebb2b87b56b7/proxyip=198.199.84.192?ed=2560",
@@ -420,9 +420,9 @@
     },
     {
       "type": "trojan",
-      "tag": "سرویس رایگان نوا @irnova 188.164.248.36:443 [TROJAN]",
-      "server": "188.164.248.36",
-      "server_port": 443,
+      "tag": "سرویس رایگان نوا @irnova 104.19.46.70:2087 [TROJAN]",
+      "server": "104.19.46.70",
+      "server_port": 2087,
       "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
       "transport": {
         "type": "ws",
@@ -504,22 +504,22 @@
       "tag": "☑️ 手动切换",
       "outbounds": [
         "سرویس رایگان نوا @irnova lunar-finch-f1d7-70f08909.pages.dev:443 [VLESS]",
-        "سرویس رایگان نوا @irnova 162.159.138.42:2053 [TROJAN]",
-        "سرویس رایگان نوا @irnova 108.162.198.51:443 [SS]",
-        "سرویس رایگان نوا @irnova 104.18.41.91:2083 [VLESS]",
-        "سرویس رایگان نوا @irnova 104.19.168.118:8443 [TROJAN]",
-        "سرویس رایگان نوا @irnova 198.41.208.171:2083 [SS]",
-        "سرویس رایگان نوا @irnova 104.17.102.189:2083 [VLESS]",
-        "سرویس رایگان نوا @irnova 108.162.198.214:2096 [TROJAN]",
-        "سرویس رایگان نوا @irnova 172.66.208.32:2087 [SS]",
-        "سرویس رایگان نوا @irnova 172.64.153.150:2053 [VLESS]",
-        "سرویس رایگان نوا @irnova 172.64.67.71:443 [TROJAN]",
-        "سرویس رایگان نوا @irnova 162.159.138.128:2087 [SS]",
-        "سرویس رایگان نوا @irnova 104.17.52.150:2083 [VLESS]",
-        "سرویس رایگان نوا @irnova 172.67.163.241:2053 [TROJAN]",
-        "سرویس رایگان نوا @irnova 104.18.33.252:2096 [SS]",
-        "سرویس رایگان نوا @irnova 172.66.0.133:443 [VLESS]",
-        "سرویس رایگان نوا @irnova 188.164.248.36:443 [TROJAN]",
+        "سرویس رایگان نوا @irnova 172.67.156.221:2083 [TROJAN]",
+        "سرویس رایگان نوا @irnova 172.64.151.97:2087 [SS]",
+        "سرویس رایگان نوا @irnova 162.159.148.63:8443 [VLESS]",
+        "سرویس رایگان نوا @irnova 162.159.138.238:2096 [TROJAN]",
+        "سرویس رایگان نوا @irnova 104.19.34.51:2087 [SS]",
+        "سرویس رایگان نوا @irnova 104.19.58.164:2053 [VLESS]",
+        "سرویس رایگان نوا @irnova 162.159.158.215:2053 [TROJAN]",
+        "سرویس رایگان نوا @irnova 104.17.185.192:443 [SS]",
+        "سرویس رایگان نوا @irnova 172.66.208.154:2096 [VLESS]",
+        "سرویس رایگان نوا @irnova 104.17.140.30:8443 [TROJAN]",
+        "سرویس رایگان نوا @irnova 172.67.154.184:443 [SS]",
+        "سرویس رایگان نوا @irnova 104.17.138.62:443 [VLESS]",
+        "سرویس رایگان نوا @irnova 104.17.132.148:2053 [TROJAN]",
+        "سرویس رایگان نوا @irnova 104.26.14.68:2087 [SS]",
+        "سرویس رایگان نوا @irnova 104.17.138.113:2083 [VLESS]",
+        "سرویس رایگان نوا @irnova 104.19.46.70:2087 [TROJAN]",
         "سرویس رایگان نوا @irnova 104.18.0.0:443 [SS]",
         "سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS]",
         "📢 https://t.me/irnova",
@@ -913,22 +913,22 @@
       "outbounds": [
         "DIRECT",
         "سرویس رایگان نوا @irnova lunar-finch-f1d7-70f08909.pages.dev:443 [VLESS]",
-        "سرویس رایگان نوا @irnova 162.159.138.42:2053 [TROJAN]",
-        "سرویس رایگان نوا @irnova 108.162.198.51:443 [SS]",
-        "سرویس رایگان نوا @irnova 104.18.41.91:2083 [VLESS]",
-        "سرویس رایگان نوا @irnova 104.19.168.118:8443 [TROJAN]",
-        "سرویس رایگان نوا @irnova 198.41.208.171:2083 [SS]",
-        "سرویس رایگان نوا @irnova 104.17.102.189:2083 [VLESS]",
-        "سرویس رایگان نوا @irnova 108.162.198.214:2096 [TROJAN]",
-        "سرویس رایگان نوا @irnova 172.66.208.32:2087 [SS]",
-        "سرویس رایگان نوا @irnova 172.64.153.150:2053 [VLESS]",
-        "سرویس رایگان نوا @irnova 172.64.67.71:443 [TROJAN]",
-        "سرویس رایگان نوا @irnova 162.159.138.128:2087 [SS]",
-        "سرویس رایگان نوا @irnova 104.17.52.150:2083 [VLESS]",
-        "سرویس رایگان نوا @irnova 172.67.163.241:2053 [TROJAN]",
-        "سرویس رایگان نوا @irnova 104.18.33.252:2096 [SS]",
-        "سرویس رایگان نوا @irnova 172.66.0.133:443 [VLESS]",
-        "سرویس رایگان نوا @irnova 188.164.248.36:443 [TROJAN]",
+        "سرویس رایگان نوا @irnova 172.67.156.221:2083 [TROJAN]",
+        "سرویس رایگان نوا @irnova 172.64.151.97:2087 [SS]",
+        "سرویس رایگان نوا @irnova 162.159.148.63:8443 [VLESS]",
+        "سرویس رایگان نوا @irnova 162.159.138.238:2096 [TROJAN]",
+        "سرویس رایگان نوا @irnova 104.19.34.51:2087 [SS]",
+        "سرویس رایگان نوا @irnova 104.19.58.164:2053 [VLESS]",
+        "سرویس رایگان نوا @irnova 162.159.158.215:2053 [TROJAN]",
+        "سرویس رایگان نوا @irnova 104.17.185.192:443 [SS]",
+        "سرویس رایگان نوا @irnova 172.66.208.154:2096 [VLESS]",
+        "سرویس رایگان نوا @irnova 104.17.140.30:8443 [TROJAN]",
+        "سرویس رایگان نوا @irnova 172.67.154.184:443 [SS]",
+        "سرویس رایگان نوا @irnova 104.17.138.62:443 [VLESS]",
+        "سرویس رایگان نوا @irnova 104.17.132.148:2053 [TROJAN]",
+        "سرویس رایگان نوا @irnova 104.26.14.68:2087 [SS]",
+        "سرویس رایگان نوا @irnova 104.17.138.113:2083 [VLESS]",
+        "سرویس رایگان نوا @irnova 104.19.46.70:2087 [TROJAN]",
         "سرویس رایگان نوا @irnova 104.18.0.0:443 [SS]",
         "سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS]",
         "📢 https://t.me/irnova",
