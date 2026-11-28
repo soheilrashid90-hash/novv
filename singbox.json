@@ -103,8 +103,8 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "سرویس رایگان نوا @irnova 172.64.229.133:2087 [SS]",
-      "server": "172.64.229.133",
+      "tag": "سرویس رایگان نوا @irnova 104.18.35.72:2087 [SS]",
+      "server": "104.18.35.72",
       "server_port": 2087,
       "method": "aes-128-gcm",
       "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
@@ -124,29 +124,8 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "سرویس رایگان نوا @irnova 8.35.211.172:2053 [SS]",
-      "server": "8.35.211.172",
-      "server_port": 2053,
-      "method": "aes-128-gcm",
-      "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
-      "plugin": "v2ray-plugin",
-      "plugin_opts": "mode=websocket;host=lunar-finch-f1d7-70f08909.pages.dev;path=/ebb2b87b56b7/proxyip\\=198.199.84.192?enc\\=aes-128-gcm&ed\\=2560;tls",
-      "tls": {
-        "enabled": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "ech": {
-          "enabled": true,
-          "query_server_name": "cloudflare-ech.com"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "سرویس رایگان نوا @irnova 104.16.249.56:2083 [SS]",
-      "server": "104.16.249.56",
+      "tag": "سرویس رایگان نوا @irnova 104.17.174.183:2083 [SS]",
+      "server": "104.17.174.183",
       "server_port": 2083,
       "method": "aes-128-gcm",
       "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
@@ -166,155 +145,8 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "سرویس رایگان نوا @irnova 172.64.154.169:2087 [SS]",
-      "server": "172.64.154.169",
-      "server_port": 2087,
-      "method": "aes-128-gcm",
-      "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
-      "plugin": "v2ray-plugin",
-      "plugin_opts": "mode=websocket;host=lunar-finch-f1d7-70f08909.pages.dev;path=/ebb2b87b56b7/proxyip\\=198.199.84.192?enc\\=aes-128-gcm&ed\\=2560;tls",
-      "tls": {
-        "enabled": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "ech": {
-          "enabled": true,
-          "query_server_name": "cloudflare-ech.com"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "سرویس رایگان نوا @irnova 104.19.2.53:2096 [SS]",
-      "server": "104.19.2.53",
-      "server_port": 2096,
-      "method": "aes-128-gcm",
-      "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
-      "plugin": "v2ray-plugin",
-      "plugin_opts": "mode=websocket;host=lunar-finch-f1d7-70f08909.pages.dev;path=/ebb2b87b56b7/proxyip\\=198.199.84.192?enc\\=aes-128-gcm&ed\\=2560;tls",
-      "tls": {
-        "enabled": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "ech": {
-          "enabled": true,
-          "query_server_name": "cloudflare-ech.com"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "سرویس رایگان نوا @irnova 104.17.56.110:2053 [SS]",
-      "server": "104.17.56.110",
-      "server_port": 2053,
-      "method": "aes-128-gcm",
-      "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
-      "plugin": "v2ray-plugin",
-      "plugin_opts": "mode=websocket;host=lunar-finch-f1d7-70f08909.pages.dev;path=/ebb2b87b56b7/proxyip\\=198.199.84.192?enc\\=aes-128-gcm&ed\\=2560;tls",
-      "tls": {
-        "enabled": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "ech": {
-          "enabled": true,
-          "query_server_name": "cloudflare-ech.com"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "سرویس رایگان نوا @irnova 172.64.151.157:2096 [SS]",
-      "server": "172.64.151.157",
-      "server_port": 2096,
-      "method": "aes-128-gcm",
-      "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
-      "plugin": "v2ray-plugin",
-      "plugin_opts": "mode=websocket;host=lunar-finch-f1d7-70f08909.pages.dev;path=/ebb2b87b56b7/proxyip\\=198.199.84.192?enc\\=aes-128-gcm&ed\\=2560;tls",
-      "tls": {
-        "enabled": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "ech": {
-          "enabled": true,
-          "query_server_name": "cloudflare-ech.com"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "سرویس رایگان نوا @irnova 104.18.40.107:2053 [SS]",
-      "server": "104.18.40.107",
-      "server_port": 2053,
-      "method": "aes-128-gcm",
-      "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
-      "plugin": "v2ray-plugin",
-      "plugin_opts": "mode=websocket;host=lunar-finch-f1d7-70f08909.pages.dev;path=/ebb2b87b56b7/proxyip\\=198.199.84.192?enc\\=aes-128-gcm&ed\\=2560;tls",
-      "tls": {
-        "enabled": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "ech": {
-          "enabled": true,
-          "query_server_name": "cloudflare-ech.com"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "سرویس رایگان نوا @irnova 172.66.1.206:2083 [SS]",
-      "server": "172.66.1.206",
-      "server_port": 2083,
-      "method": "aes-128-gcm",
-      "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
-      "plugin": "v2ray-plugin",
-      "plugin_opts": "mode=websocket;host=lunar-finch-f1d7-70f08909.pages.dev;path=/ebb2b87b56b7/proxyip\\=198.199.84.192?enc\\=aes-128-gcm&ed\\=2560;tls",
-      "tls": {
-        "enabled": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "ech": {
-          "enabled": true,
-          "query_server_name": "cloudflare-ech.com"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "سرویس رایگان نوا @irnova 104.18.35.39:2087 [SS]",
-      "server": "104.18.35.39",
-      "server_port": 2087,
-      "method": "aes-128-gcm",
-      "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
-      "plugin": "v2ray-plugin",
-      "plugin_opts": "mode=websocket;host=lunar-finch-f1d7-70f08909.pages.dev;path=/ebb2b87b56b7/proxyip\\=198.199.84.192?enc\\=aes-128-gcm&ed\\=2560;tls",
-      "tls": {
-        "enabled": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "ech": {
-          "enabled": true,
-          "query_server_name": "cloudflare-ech.com"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "سرویس رایگان نوا @irnova 104.19.17.62:8443 [SS]",
-      "server": "104.19.17.62",
+      "tag": "سرویس رایگان نوا @irnova 104.19.42.208:8443 [SS]",
+      "server": "104.19.42.208",
       "server_port": 8443,
       "method": "aes-128-gcm",
       "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
@@ -334,29 +166,8 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "سرویس رایگان نوا @irnova 104.19.17.178:2083 [SS]",
-      "server": "104.19.17.178",
-      "server_port": 2083,
-      "method": "aes-128-gcm",
-      "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
-      "plugin": "v2ray-plugin",
-      "plugin_opts": "mode=websocket;host=lunar-finch-f1d7-70f08909.pages.dev;path=/ebb2b87b56b7/proxyip\\=198.199.84.192?enc\\=aes-128-gcm&ed\\=2560;tls",
-      "tls": {
-        "enabled": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "ech": {
-          "enabled": true,
-          "query_server_name": "cloudflare-ech.com"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "سرویس رایگان نوا @irnova 172.64.159.55:2053 [SS]",
-      "server": "172.64.159.55",
+      "tag": "سرویس رایگان نوا @irnova 104.18.40.207:2053 [SS]",
+      "server": "104.18.40.207",
       "server_port": 2053,
       "method": "aes-128-gcm",
       "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
@@ -376,50 +187,8 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "سرویس رایگان نوا @irnova 104.18.40.222:2083 [SS]",
-      "server": "104.18.40.222",
-      "server_port": 2083,
-      "method": "aes-128-gcm",
-      "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
-      "plugin": "v2ray-plugin",
-      "plugin_opts": "mode=websocket;host=lunar-finch-f1d7-70f08909.pages.dev;path=/ebb2b87b56b7/proxyip\\=198.199.84.192?enc\\=aes-128-gcm&ed\\=2560;tls",
-      "tls": {
-        "enabled": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "ech": {
-          "enabled": true,
-          "query_server_name": "cloudflare-ech.com"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "سرویس رایگان نوا @irnova 104.19.57.77:2096 [SS]",
-      "server": "104.19.57.77",
-      "server_port": 2096,
-      "method": "aes-128-gcm",
-      "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
-      "plugin": "v2ray-plugin",
-      "plugin_opts": "mode=websocket;host=lunar-finch-f1d7-70f08909.pages.dev;path=/ebb2b87b56b7/proxyip\\=198.199.84.192?enc\\=aes-128-gcm&ed\\=2560;tls",
-      "tls": {
-        "enabled": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "ech": {
-          "enabled": true,
-          "query_server_name": "cloudflare-ech.com"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "سرویس رایگان نوا @irnova 162.159.47.140:2087 [SS]",
-      "server": "162.159.47.140",
+      "tag": "سرویس رایگان نوا @irnova 172.66.1.211:2087 [SS]",
+      "server": "172.66.1.211",
       "server_port": 2087,
       "method": "aes-128-gcm",
       "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
@@ -439,9 +208,219 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "سرویس رایگان نوا @irnova 104.18.1.1:2053 [SS]",
-      "server": "104.18.1.1",
+      "tag": "سرویس رایگان نوا @irnova 104.26.15.186:2087 [SS]",
+      "server": "104.26.15.186",
+      "server_port": 2087,
+      "method": "aes-128-gcm",
+      "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
+      "plugin": "v2ray-plugin",
+      "plugin_opts": "mode=websocket;host=lunar-finch-f1d7-70f08909.pages.dev;path=/ebb2b87b56b7/proxyip\\=198.199.84.192?enc\\=aes-128-gcm&ed\\=2560;tls",
+      "tls": {
+        "enabled": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "ech": {
+          "enabled": true,
+          "query_server_name": "cloudflare-ech.com"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "سرویس رایگان نوا @irnova 162.159.158.104:2053 [SS]",
+      "server": "162.159.158.104",
       "server_port": 2053,
+      "method": "aes-128-gcm",
+      "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
+      "plugin": "v2ray-plugin",
+      "plugin_opts": "mode=websocket;host=lunar-finch-f1d7-70f08909.pages.dev;path=/ebb2b87b56b7/proxyip\\=198.199.84.192?enc\\=aes-128-gcm&ed\\=2560;tls",
+      "tls": {
+        "enabled": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "ech": {
+          "enabled": true,
+          "query_server_name": "cloudflare-ech.com"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "سرویس رایگان نوا @irnova 172.66.129.212:8443 [SS]",
+      "server": "172.66.129.212",
+      "server_port": 8443,
+      "method": "aes-128-gcm",
+      "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
+      "plugin": "v2ray-plugin",
+      "plugin_opts": "mode=websocket;host=lunar-finch-f1d7-70f08909.pages.dev;path=/ebb2b87b56b7/proxyip\\=198.199.84.192?enc\\=aes-128-gcm&ed\\=2560;tls",
+      "tls": {
+        "enabled": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "ech": {
+          "enabled": true,
+          "query_server_name": "cloudflare-ech.com"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "سرویس رایگان نوا @irnova 172.64.159.0:443 [SS]",
+      "server": "172.64.159.0",
+      "server_port": 443,
+      "method": "aes-128-gcm",
+      "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
+      "plugin": "v2ray-plugin",
+      "plugin_opts": "mode=websocket;host=lunar-finch-f1d7-70f08909.pages.dev;path=/ebb2b87b56b7/proxyip\\=198.199.84.192?enc\\=aes-128-gcm&ed\\=2560;tls",
+      "tls": {
+        "enabled": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "ech": {
+          "enabled": true,
+          "query_server_name": "cloudflare-ech.com"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "سرویس رایگان نوا @irnova 104.18.42.91:8443 [SS]",
+      "server": "104.18.42.91",
+      "server_port": 8443,
+      "method": "aes-128-gcm",
+      "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
+      "plugin": "v2ray-plugin",
+      "plugin_opts": "mode=websocket;host=lunar-finch-f1d7-70f08909.pages.dev;path=/ebb2b87b56b7/proxyip\\=198.199.84.192?enc\\=aes-128-gcm&ed\\=2560;tls",
+      "tls": {
+        "enabled": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "ech": {
+          "enabled": true,
+          "query_server_name": "cloudflare-ech.com"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "سرویس رایگان نوا @irnova 104.26.13.55:2087 [SS]",
+      "server": "104.26.13.55",
+      "server_port": 2087,
+      "method": "aes-128-gcm",
+      "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
+      "plugin": "v2ray-plugin",
+      "plugin_opts": "mode=websocket;host=lunar-finch-f1d7-70f08909.pages.dev;path=/ebb2b87b56b7/proxyip\\=198.199.84.192?enc\\=aes-128-gcm&ed\\=2560;tls",
+      "tls": {
+        "enabled": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "ech": {
+          "enabled": true,
+          "query_server_name": "cloudflare-ech.com"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "سرویس رایگان نوا @irnova 162.159.158.10:2096 [SS]",
+      "server": "162.159.158.10",
+      "server_port": 2096,
+      "method": "aes-128-gcm",
+      "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
+      "plugin": "v2ray-plugin",
+      "plugin_opts": "mode=websocket;host=lunar-finch-f1d7-70f08909.pages.dev;path=/ebb2b87b56b7/proxyip\\=198.199.84.192?enc\\=aes-128-gcm&ed\\=2560;tls",
+      "tls": {
+        "enabled": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "ech": {
+          "enabled": true,
+          "query_server_name": "cloudflare-ech.com"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "سرویس رایگان نوا @irnova 172.67.67.112:2053 [SS]",
+      "server": "172.67.67.112",
+      "server_port": 2053,
+      "method": "aes-128-gcm",
+      "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
+      "plugin": "v2ray-plugin",
+      "plugin_opts": "mode=websocket;host=lunar-finch-f1d7-70f08909.pages.dev;path=/ebb2b87b56b7/proxyip\\=198.199.84.192?enc\\=aes-128-gcm&ed\\=2560;tls",
+      "tls": {
+        "enabled": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "ech": {
+          "enabled": true,
+          "query_server_name": "cloudflare-ech.com"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "سرویس رایگان نوا @irnova 104.17.188.1:443 [SS]",
+      "server": "104.17.188.1",
+      "server_port": 443,
+      "method": "aes-128-gcm",
+      "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
+      "plugin": "v2ray-plugin",
+      "plugin_opts": "mode=websocket;host=lunar-finch-f1d7-70f08909.pages.dev;path=/ebb2b87b56b7/proxyip\\=198.199.84.192?enc\\=aes-128-gcm&ed\\=2560;tls",
+      "tls": {
+        "enabled": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "ech": {
+          "enabled": true,
+          "query_server_name": "cloudflare-ech.com"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "سرویس رایگان نوا @irnova 172.64.159.193:2087 [SS]",
+      "server": "172.64.159.193",
+      "server_port": 2087,
+      "method": "aes-128-gcm",
+      "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
+      "plugin": "v2ray-plugin",
+      "plugin_opts": "mode=websocket;host=lunar-finch-f1d7-70f08909.pages.dev;path=/ebb2b87b56b7/proxyip\\=198.199.84.192?enc\\=aes-128-gcm&ed\\=2560;tls",
+      "tls": {
+        "enabled": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "ech": {
+          "enabled": true,
+          "query_server_name": "cloudflare-ech.com"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "سرویس رایگان نوا @irnova 104.19.145.51:2096 [SS]",
+      "server": "104.19.145.51",
+      "server_port": 2096,
       "method": "aes-128-gcm",
       "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
       "plugin": "v2ray-plugin",
@@ -463,6 +442,27 @@
       "tag": "سرویس رایگان نوا @irnova 104.18.0.0:443 [SS]",
       "server": "104.18.0.0",
       "server_port": 443,
+      "method": "aes-128-gcm",
+      "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
+      "plugin": "v2ray-plugin",
+      "plugin_opts": "mode=websocket;host=lunar-finch-f1d7-70f08909.pages.dev;path=/ebb2b87b56b7/proxyip\\=198.199.84.192?enc\\=aes-128-gcm&ed\\=2560;tls",
+      "tls": {
+        "enabled": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "ech": {
+          "enabled": true,
+          "query_server_name": "cloudflare-ech.com"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "سرویس رایگان نوا @irnova 104.18.1.1:2053 [SS]",
+      "server": "104.18.1.1",
+      "server_port": 2053,
       "method": "aes-128-gcm",
       "password": "40c10d53-d563-4f5f-832d-1c270c8f76e7",
       "plugin": "v2ray-plugin",
@@ -502,24 +502,24 @@
       "tag": "☑️ 手动切换",
       "outbounds": [
         "سرویس رایگان نوا @irnova lunar-finch-f1d7-70f08909.pages.dev:443 [SS]",
-        "سرویس رایگان نوا @irnova 172.64.229.133:2087 [SS]",
-        "سرویس رایگان نوا @irnova 8.35.211.172:2053 [SS]",
-        "سرویس رایگان نوا @irnova 104.16.249.56:2083 [SS]",
-        "سرویس رایگان نوا @irnova 172.64.154.169:2087 [SS]",
-        "سرویس رایگان نوا @irnova 104.19.2.53:2096 [SS]",
-        "سرویس رایگان نوا @irnova 104.17.56.110:2053 [SS]",
-        "سرویس رایگان نوا @irnova 172.64.151.157:2096 [SS]",
-        "سرویس رایگان نوا @irnova 104.18.40.107:2053 [SS]",
-        "سرویس رایگان نوا @irnova 172.66.1.206:2083 [SS]",
-        "سرویس رایگان نوا @irnova 104.18.35.39:2087 [SS]",
-        "سرویس رایگان نوا @irnova 104.19.17.62:8443 [SS]",
-        "سرویس رایگان نوا @irnova 104.19.17.178:2083 [SS]",
-        "سرویس رایگان نوا @irnova 172.64.159.55:2053 [SS]",
-        "سرویس رایگان نوا @irnova 104.18.40.222:2083 [SS]",
-        "سرویس رایگان نوا @irnova 104.19.57.77:2096 [SS]",
-        "سرویس رایگان نوا @irnova 162.159.47.140:2087 [SS]",
-        "سرویس رایگان نوا @irnova 104.18.1.1:2053 [SS]",
+        "سرویس رایگان نوا @irnova 104.18.35.72:2087 [SS]",
+        "سرویس رایگان نوا @irnova 104.17.174.183:2083 [SS]",
+        "سرویس رایگان نوا @irnova 104.19.42.208:8443 [SS]",
+        "سرویس رایگان نوا @irnova 104.18.40.207:2053 [SS]",
+        "سرویس رایگان نوا @irnova 172.66.1.211:2087 [SS]",
+        "سرویس رایگان نوا @irnova 104.26.15.186:2087 [SS]",
+        "سرویس رایگان نوا @irnova 162.159.158.104:2053 [SS]",
+        "سرویس رایگان نوا @irnova 172.66.129.212:8443 [SS]",
+        "سرویس رایگان نوا @irnova 172.64.159.0:443 [SS]",
+        "سرویس رایگان نوا @irnova 104.18.42.91:8443 [SS]",
+        "سرویس رایگان نوا @irnova 104.26.13.55:2087 [SS]",
+        "سرویس رایگان نوا @irnova 162.159.158.10:2096 [SS]",
+        "سرویس رایگان نوا @irnova 172.67.67.112:2053 [SS]",
+        "سرویس رایگان نوا @irnova 104.17.188.1:443 [SS]",
+        "سرویس رایگان نوا @irnova 172.64.159.193:2087 [SS]",
+        "سرویس رایگان نوا @irnova 104.19.145.51:2096 [SS]",
         "سرویس رایگان نوا @irnova 104.18.0.0:443 [SS]",
+        "سرویس رایگان نوا @irnova 104.18.1.1:2053 [SS]",
         "📢 https://t.me/irnova",
         "📊 0.00GB / 9999GB (0%)  |  📅 2099-01-01"
       ]
@@ -911,24 +911,24 @@
       "outbounds": [
         "DIRECT",
         "سرویس رایگان نوا @irnova lunar-finch-f1d7-70f08909.pages.dev:443 [SS]",
-        "سرویس رایگان نوا @irnova 172.64.229.133:2087 [SS]",
-        "سرویس رایگان نوا @irnova 8.35.211.172:2053 [SS]",
-        "سرویس رایگان نوا @irnova 104.16.249.56:2083 [SS]",
-        "سرویس رایگان نوا @irnova 172.64.154.169:2087 [SS]",
-        "سرویس رایگان نوا @irnova 104.19.2.53:2096 [SS]",
-        "سرویس رایگان نوا @irnova 104.17.56.110:2053 [SS]",
-        "سرویس رایگان نوا @irnova 172.64.151.157:2096 [SS]",
-        "سرویس رایگان نوا @irnova 104.18.40.107:2053 [SS]",
-        "سرویس رایگان نوا @irnova 172.66.1.206:2083 [SS]",
-        "سرویس رایگان نوا @irnova 104.18.35.39:2087 [SS]",
-        "سرویس رایگان نوا @irnova 104.19.17.62:8443 [SS]",
-        "سرویس رایگان نوا @irnova 104.19.17.178:2083 [SS]",
-        "سرویس رایگان نوا @irnova 172.64.159.55:2053 [SS]",
-        "سرویس رایگان نوا @irnova 104.18.40.222:2083 [SS]",
-        "سرویس رایگان نوا @irnova 104.19.57.77:2096 [SS]",
-        "سرویس رایگان نوا @irnova 162.159.47.140:2087 [SS]",
-        "سرویس رایگان نوا @irnova 104.18.1.1:2053 [SS]",
+        "سرویس رایگان نوا @irnova 104.18.35.72:2087 [SS]",
+        "سرویس رایگان نوا @irnova 104.17.174.183:2083 [SS]",
+        "سرویس رایگان نوا @irnova 104.19.42.208:8443 [SS]",
+        "سرویس رایگان نوا @irnova 104.18.40.207:2053 [SS]",
+        "سرویس رایگان نوا @irnova 172.66.1.211:2087 [SS]",
+        "سرویس رایگان نوا @irnova 104.26.15.186:2087 [SS]",
+        "سرویس رایگان نوا @irnova 162.159.158.104:2053 [SS]",
+        "سرویس رایگان نوا @irnova 172.66.129.212:8443 [SS]",
+        "سرویس رایگان نوا @irnova 172.64.159.0:443 [SS]",
+        "سرویس رایگان نوا @irnova 104.18.42.91:8443 [SS]",
+        "سرویس رایگان نوا @irnova 104.26.13.55:2087 [SS]",
+        "سرویس رایگان نوا @irnova 162.159.158.10:2096 [SS]",
+        "سرویس رایگان نوا @irnova 172.67.67.112:2053 [SS]",
+        "سرویس رایگان نوا @irnova 104.17.188.1:443 [SS]",
+        "سرویس رایگان نوا @irnova 172.64.159.193:2087 [SS]",
+        "سرویس رایگان نوا @irnova 104.19.145.51:2096 [SS]",
         "سرویس رایگان نوا @irnova 104.18.0.0:443 [SS]",
+        "سرویس رایگان نوا @irnova 104.18.1.1:2053 [SS]",
         "📢 https://t.me/irnova",
         "📊 0.00GB / 9999GB (0%)  |  📅 2099-01-01"
       ]
