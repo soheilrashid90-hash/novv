@@ -96,7 +96,7 @@
       "tls": {
         "enabled": true,
         "server_name": "lunar-finch-f1d7-70f08909.pages.dev",
-        "insecure": false,
+        "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -123,7 +123,7 @@
       "tls": {
         "enabled": true,
         "server_name": "lunar-finch-f1d7-70f08909.pages.dev",
-        "insecure": false,
+        "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -150,7 +150,7 @@
       "tls": {
         "enabled": true,
         "server_name": "lunar-finch-f1d7-70f08909.pages.dev",
-        "insecure": false,
+        "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -177,7 +177,7 @@
       "tls": {
         "enabled": true,
         "server_name": "lunar-finch-f1d7-70f08909.pages.dev",
-        "insecure": false,
+        "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -204,7 +204,7 @@
       "tls": {
         "enabled": true,
         "server_name": "lunar-finch-f1d7-70f08909.pages.dev",
-        "insecure": false,
+        "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -231,7 +231,7 @@
       "tls": {
         "enabled": true,
         "server_name": "lunar-finch-f1d7-70f08909.pages.dev",
-        "insecure": false,
+        "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -258,7 +258,7 @@
       "tls": {
         "enabled": true,
         "server_name": "lunar-finch-f1d7-70f08909.pages.dev",
-        "insecure": false,
+        "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -285,7 +285,7 @@
       "tls": {
         "enabled": true,
         "server_name": "lunar-finch-f1d7-70f08909.pages.dev",
-        "insecure": false,
+        "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -312,7 +312,7 @@
       "tls": {
         "enabled": true,
         "server_name": "lunar-finch-f1d7-70f08909.pages.dev",
-        "insecure": false,
+        "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -339,7 +339,7 @@
       "tls": {
         "enabled": true,
         "server_name": "lunar-finch-f1d7-70f08909.pages.dev",
-        "insecure": false,
+        "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -366,7 +366,7 @@
       "tls": {
         "enabled": true,
         "server_name": "lunar-finch-f1d7-70f08909.pages.dev",
-        "insecure": false,
+        "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -393,7 +393,7 @@
       "tls": {
         "enabled": true,
         "server_name": "lunar-finch-f1d7-70f08909.pages.dev",
-        "insecure": false,
+        "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -420,7 +420,7 @@
       "tls": {
         "enabled": true,
         "server_name": "lunar-finch-f1d7-70f08909.pages.dev",
-        "insecure": false,
+        "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -447,7 +447,7 @@
       "tls": {
         "enabled": true,
         "server_name": "lunar-finch-f1d7-70f08909.pages.dev",
-        "insecure": false,
+        "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -474,7 +474,7 @@
       "tls": {
         "enabled": true,
         "server_name": "lunar-finch-f1d7-70f08909.pages.dev",
-        "insecure": false,
+        "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -501,7 +501,7 @@
       "tls": {
         "enabled": true,
         "server_name": "lunar-finch-f1d7-70f08909.pages.dev",
-        "insecure": false,
+        "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -528,7 +528,7 @@
       "tls": {
         "enabled": true,
         "server_name": "lunar-finch-f1d7-70f08909.pages.dev",
-        "insecure": false,
+        "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -555,7 +555,7 @@
       "tls": {
         "enabled": true,
         "server_name": "lunar-finch-f1d7-70f08909.pages.dev",
-        "insecure": false,
+        "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -582,7 +582,7 @@
       "tls": {
         "enabled": true,
         "server_name": "lunar-finch-f1d7-70f08909.pages.dev",
-        "insecure": false,
+        "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -609,7 +609,7 @@
       "tls": {
         "enabled": true,
         "server_name": "lunar-finch-f1d7-70f08909.pages.dev",
-        "insecure": false,
+        "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
