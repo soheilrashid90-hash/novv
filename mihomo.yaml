@@ -54,8 +54,8 @@ proxies:
   - {name: "سرویس رایگان نوا @irnova 172.64.146.49:2053 [VLESS]", server: 172.64.146.49, port: 2053, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: true, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: "/ebb2b87b56b7/proxyip=198.199.84.192?ed=2560", headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
   - {name: "سرویس رایگان نوا @irnova 104.19.144.118:443 [VLESS]", server: 104.19.144.118, port: 443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: true, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: "/ebb2b87b56b7/proxyip=198.199.84.192?ed=2560", headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
   - {name: "سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS]", server: 104.18.1.1, port: 2053, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: true, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: "/ebb2b87b56b7/proxyip=198.199.84.192?ed=2560", headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
-  - {name: "سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS] 2", server: 104.18.1.1, port: 2053, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: true, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: "/ebb2b87b56b7/proxyip=198.199.84.192?ed=2560", headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
   - {name: "سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS]", server: 104.18.0.0, port: 443, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: true, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: "/ebb2b87b56b7/proxyip=198.199.84.192?ed=2560", headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
+  - {name: "سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS] 2", server: 104.18.1.1, port: 2053, type: vless, uuid: 40c10d53-d563-4f5f-832d-1c270c8f76e7, tls: true, skip-cert-verify: true, servername: lunar-finch-f1d7-70f08909.pages.dev, client-fingerprint: unsafe, network: ws, ws-opts: {path: "/ebb2b87b56b7/proxyip=198.199.84.192?ed=2560", headers: {Host: lunar-finch-f1d7-70f08909.pages.dev}}, ech-opts: {enable: true, query-server-name: cloudflare-ech.com}}
 proxy-groups:
   - name: 🚀 节点选择
     type: select
@@ -95,8 +95,8 @@ proxy-groups:
       - سرویس رایگان نوا @irnova 172.64.146.49:2053 [VLESS]
       - سرویس رایگان نوا @irnova 104.19.144.118:443 [VLESS]
       - سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS]
-      - سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS] 2
       - سرویس رایگان نوا @irnova 104.18.0.0:443 [VLESS]
+      - سرویس رایگان نوا @irnova 104.18.1.1:2053 [VLESS] 2
   - name: ♻️ 自动选择
     type: url-test
     url: http://www.gstatic.com/generate_204
