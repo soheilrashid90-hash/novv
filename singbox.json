@@ -100,10 +100,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "random"
-        },
-        "ech": {
-          "enabled": true,
-          "query_server_name": "cloudflare-ech.com"
         }
       }
     },
@@ -127,10 +123,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "random"
-        },
-        "ech": {
-          "enabled": true,
-          "query_server_name": "cloudflare-ech.com"
         }
       }
     },
@@ -154,10 +146,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "random"
-        },
-        "ech": {
-          "enabled": true,
-          "query_server_name": "cloudflare-ech.com"
         }
       }
     },
@@ -181,10 +169,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "random"
-        },
-        "ech": {
-          "enabled": true,
-          "query_server_name": "cloudflare-ech.com"
         }
       }
     },
@@ -208,10 +192,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "random"
-        },
-        "ech": {
-          "enabled": true,
-          "query_server_name": "cloudflare-ech.com"
         }
       }
     },
@@ -235,10 +215,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "random"
-        },
-        "ech": {
-          "enabled": true,
-          "query_server_name": "cloudflare-ech.com"
         }
       }
     },
@@ -262,10 +238,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "random"
-        },
-        "ech": {
-          "enabled": true,
-          "query_server_name": "cloudflare-ech.com"
         }
       }
     },
@@ -289,10 +261,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "random"
-        },
-        "ech": {
-          "enabled": true,
-          "query_server_name": "cloudflare-ech.com"
         }
       }
     },
@@ -316,10 +284,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "random"
-        },
-        "ech": {
-          "enabled": true,
-          "query_server_name": "cloudflare-ech.com"
         }
       }
     },
@@ -343,10 +307,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "random"
-        },
-        "ech": {
-          "enabled": true,
-          "query_server_name": "cloudflare-ech.com"
         }
       }
     },
@@ -370,10 +330,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "random"
-        },
-        "ech": {
-          "enabled": true,
-          "query_server_name": "cloudflare-ech.com"
         }
       }
     },
@@ -397,10 +353,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "random"
-        },
-        "ech": {
-          "enabled": true,
-          "query_server_name": "cloudflare-ech.com"
         }
       }
     },
@@ -424,10 +376,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "random"
-        },
-        "ech": {
-          "enabled": true,
-          "query_server_name": "cloudflare-ech.com"
         }
       }
     },
@@ -451,10 +399,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "random"
-        },
-        "ech": {
-          "enabled": true,
-          "query_server_name": "cloudflare-ech.com"
         }
       }
     },
@@ -478,10 +422,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "random"
-        },
-        "ech": {
-          "enabled": true,
-          "query_server_name": "cloudflare-ech.com"
         }
       }
     },
@@ -505,10 +445,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "random"
-        },
-        "ech": {
-          "enabled": true,
-          "query_server_name": "cloudflare-ech.com"
         }
       }
     },
@@ -532,10 +468,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "random"
-        },
-        "ech": {
-          "enabled": true,
-          "query_server_name": "cloudflare-ech.com"
         }
       }
     },
@@ -559,10 +491,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "random"
-        },
-        "ech": {
-          "enabled": true,
-          "query_server_name": "cloudflare-ech.com"
         }
       }
     },
@@ -586,10 +514,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "random"
-        },
-        "ech": {
-          "enabled": true,
-          "query_server_name": "cloudflare-ech.com"
         }
       }
     },
@@ -613,10 +537,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "random"
-        },
-        "ech": {
-          "enabled": true,
-          "query_server_name": "cloudflare-ech.com"
         }
       }
     },
